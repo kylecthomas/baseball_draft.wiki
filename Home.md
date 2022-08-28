@@ -21,3 +21,6 @@ Program Functions:
    **Track players who have been drafted by other teams, or by your own
    **Track the amount spent so far and what you have left to spend
    **Track the stats of your team so far and suggest what stats and players you should target moving forward
+
+
+![](https://github.com/kylecthomas/baseball_draft/blob/master/baseball_draft_screenshot.png?raw=true)
